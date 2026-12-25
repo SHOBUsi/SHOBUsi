@@ -1,71 +1,73 @@
 # Soriful Islam Shoaib
 
-MSc Cybersecurity | Northumbria University (2026)  
-London, UK | [LinkedIn](https://linkedin.com/in/soriful-islam-shoaib) | [Email](mailto:007shobusi@gmail.com)
+**MSc Cybersecurity, Northumbria University (2026) · London, UK**
 
----
+I build and document security labs: enterprise networks, PKI, and Active Directory on AWS. I'm also an IEEE-published co-author on dark web research and have two entries in Exploit-DB's Google Hacking Database.
 
-## About Me
-
-Cybersecurity graduate with hands-on experience in network security architecture, 
-PKI design, SIEM tooling, and risk analysis. Published researcher on Exploit DB 
-(GHDB-IDs: 7787 & 7788) and an IEEE-published author on dark web threat analysis.
-
-
----
-
-## Skills & Tools
-
-| Domain | Tools / Frameworks |
-|---|---|
-| Frameworks | ISO 27001, NIST, Cyber Essentials |
-| SIEM & Monitoring | Splunk, Wireshark, Defender XDR, Sentinel|
-| Network Security | Cisco IOS, IPsec VPN, Firewall ACL, VLAN, Zero Trust |
-| Pentesting | Nmap, Metasploit, Burp Suite |
-| Cloud & Infra | AWS, Windows Server 2019, Linux, macOS |
-| Scripting | Python, Bash |
-| PKI / Certs | CA Management, TLS, Certificate Lifecycle |
+**[Portfolio](https://shobusi.github.io)** · **[LinkedIn](https://linkedin.com/in/soriful-islam-shoaib)** · **[Email](mailto:007shobusi@gmail.com)**
 
 ---
 
 ## Featured Projects
 
-### 🔐 [Network Security Architecture & Defense Implementation](https://github.com/SHOBUsi/secure-network-design-cisco-pkt)
-Redesigned and hardened a full enterprise network from scratch for a simulated banking environment.  
-Zero Trust zoning via Cisco ASA, IPSec VPN (AES-256), IOS IPS, OSPF, VLANs, ACLs, SSH/AAA.  
-Documented across 4 technical write-ups with full Packet Tracer simulation file included.  
-`cisco-asa` `ipsec-vpn` `zero-trust` `network-security` `firewall`
+### [Active Directory Domain Controller on AWS](https://github.com/SHOBUsi/aws-domain-controller-lab)
 
-### 🏛️ [Two-Tier PKI Design & Implementation](https://github.com/SHOBUsi/two-tier-pki-windows-server)
-End-to-end PKI build: offline Root CA (RSA 4096/SHA-256) → Enterprise Issuing CA → IIS TLS termination.  
-Deployed on AWS EC2 · Active Directory CS · Wireshark-validated HTTPS certificate chain.  
-Documented with screenshots at every stage from key ceremony to green-padlocked browser proof.  
-`pki` `active-directory` `tls` `aws` `windows-server` `certificate-authority`
+Built a Windows Server 2022 domain controller on EC2, from an empty VPC to a verified domain with DNS. RDP is limited to a single source IP. Includes a seven-phase walkthrough, a troubleshooting guide and a PowerShell verification script.
 
-### 📋 [Information Governance Policy — Cafe de Fantastica](https://github.com/SHOBUsi/information-governance-policy-msc)
-Designed a complete, end-to-end Information Governance Policy for a tech-dependent UK business.  
-Covers UK GDPR, DPA 2018, PCI-DSS, ISO 27001, ISO 22301, NIST SP 800-30, disaster recovery, and a 5-stage implementation roadmap.  
-`iso27001` `gdpr` `risk-management` `data-protection` `compliance`
+`Active Directory` `Windows Server 2022` `AWS VPC` `DNS` `PowerShell`
 
-### 🔬 Traffic Analysis Research — MSc Dissertation
-Risk pattern analysis of anonymity networks (Tor).  
-Website fingerprinting and flow-correlation techniques.  
-Controlled simulation via the Shadow network simulator.
+### [Two-Tier PKI Design & Implementation](https://github.com/SHOBUsi/two-tier-pki-windows-server)
+
+Built a full certificate chain on AWS EC2: offline Root CA (RSA 4096 / SHA-256), Enterprise Issuing CA, and an IIS site served over HTTPS. Screenshots cover each stage, from Root CA setup to the trusted certificate in the browser.
+
+`AD CS` `TLS` `IIS` `Active Directory` `AWS EC2`
+
+### [Enterprise Network Security Architecture](https://github.com/SHOBUsi/secure-network-design-cisco-pkt)
+
+Redesigned the network of a simulated bank, with separate DMZ, HQ and branch zones behind a Cisco ASA firewall and an AES-256 IPsec VPN between sites. Includes four technical write-ups and the Packet Tracer file.
+
+`Cisco ASA` `IPsec VPN` `OSPF` `VLANs` `ACLs` `IOS IPS` `Zero Trust`
+
+### [Information Governance Policy](https://github.com/SHOBUsi/information-governance-policy-msc)
+
+Wrote a complete policy for a fictional UK café chain, covering data retention, risk scoring, business continuity, disaster recovery and compliance auditing.
+
+`UK GDPR` `DPA 2018` `PCI-DSS` `ISO 27001` `ISO 22301` `NIST SP 800-30`
+
+### Tor Traffic Analysis (MSc dissertation)
+
+Studied how far traffic analysis can weaken anonymity on the Tor network, including website fingerprinting and flow correlation, using controlled simulations in Shadow.
+
+`Tor` `Traffic Analysis` `Shadow` `Research`
 
 ---
 
 ## Research & Publications
 
-- **Exploit DB** — Google Dorks accepted (GHDB-IDs: 7787 & 7788)  
-  Identified exposed email-subdomain dashboards and unsecured EMS login portals.
+- **IEEE CCICT 2024:** *The Enigma of the Dark Web: A Duality of Unrestricted Liberty and Unlawfulness*, pp. 273–278. [DOI: 10.1109/CCICT62777.2024.00053](https://doi.org/10.1109/CCICT62777.2024.00053)
+- **Exploit-DB, Google Hacking Database:** two published dorks
+  - [GHDB-7787](https://www.exploit-db.com/ghdb/7787): finds exposed dashboards on email subdomains
+  - [GHDB-7788](https://www.exploit-db.com/ghdb/7788): finds EMS Web Client login portals indexed by search engines
 
-- **IEEE 2024** — *"The Enigma of the Dark Web: A Duality of Unrestricted Liberty and Unlawfulness"*  
-  CCICT 2024, pp. 273–278. [DOI: 10.1109/CCICT62777.2024.00053](https://doi.org/10.1109/CCICT62777.2024.00053)
+---
+
+## Skills & Tools
+
+| Area | Tools and frameworks |
+| --- | --- |
+| **Cloud & infrastructure** | AWS (EC2, VPC), Windows Server, Active Directory, Linux, macOS |
+| **Network security** | Cisco IOS, Cisco ASA, IPsec VPN, ACLs, VLANs, Zero Trust |
+| **PKI & certificates** | AD CS, TLS, certificate lifecycle |
+| **SIEM & monitoring** | Microsoft Sentinel, Defender XDR, Splunk, Wireshark |
+| **Penetration testing** | Nmap, Metasploit, Burp Suite |
+| **Governance & risk** | ISO 27001, NIST, UK GDPR, Cyber Essentials |
+| **Scripting** | Python, Bash, PowerShell |
 
 ---
 
 ## Certifications
 
-- Introduction to Cybersecurity — Cisco Networking Academy (2023)
-- Cybersecurity Job Simulation — Mastercard / Forage (2023)
-- Linux for Network Engineers — Udemy (2021)
+- **In progress:** CompTIA Security+ (SY0-701)
+- Introduction to Cybersecurity, Cisco Networking Academy (2023)
+- Cybersecurity Job Simulation, Mastercard / Forage (2023)
+- Linux for Network Engineers, Udemy (2021)
