@@ -36,9 +36,9 @@ Wrote a complete policy for a fictional UK café chain, covering data retention,
 
 ### [Tor Traffic Analysis (MSc dissertation)](https://github.com/SHOBUsi/tor-traffic-analysis)
 
-Studied how far traffic analysis can weaken anonymity on the Tor network, including website fingerprinting and flow correlation, using controlled simulations in Shadow.
+Set out to test whether a packet could be tracked through the Tor network. After problems building the lab, I changed the focus to the technical, research and legal challenges of experimenting on Tor.
 
-`Tor` `Traffic Analysis` `Shadow` `Research`
+`Tor` `Traffic Analysis` `Research`
 
 ---
 
