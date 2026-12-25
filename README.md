@@ -1,8 +1,8 @@
 # Soriful Islam Shoaib
 
-**MSc Cybersecurity, Northumbria University (2026) · London, UK**
+**MSc Cybersecurity (Merit), Northumbria University · London, UK**
 
-I build and document security labs: enterprise networks, PKI, and Active Directory on AWS. I'm also an IEEE-published co-author on dark web research and have two entries in Exploit-DB's Google Hacking Database.
+I build and document security labs: enterprise networks, PKI, and Active Directory on AWS. I also co-authored an IEEE conference paper on the dark web and have two entries in Exploit-DB's Google Hacking Database.
 
 **[Portfolio](https://shobusi.github.io)** · **[LinkedIn](https://linkedin.com/in/soriful-islam-shoaib)** · **[Email](mailto:007shobusi@gmail.com)**
 
@@ -26,7 +26,7 @@ Built a full certificate chain on AWS EC2: offline Root CA (RSA 4096 / SHA-256),
 
 Redesigned the network of a simulated bank, with separate DMZ, HQ and branch zones behind a Cisco ASA firewall and an AES-256 IPsec VPN between sites. Includes a four-phase write-up and the Packet Tracer file.
 
-`Cisco ASA` `IPsec VPN` `OSPF` `VLANs` `ACLs` `IOS IPS` `Zero Trust`
+`Cisco ASA` `IPsec VPN` `OSPF` `VLANs` `ACLs`
 
 ### [Information Governance Policy](https://github.com/SHOBUsi/information-governance-policy-msc)
 
@@ -53,21 +53,22 @@ Studied how far traffic analysis can weaken anonymity on the Tor network, includ
 
 ## Skills & Tools
 
-| Area | Tools and frameworks |
+| Area | What I have used |
 | --- | --- |
-| **Cloud & infrastructure** | AWS (EC2, VPC), Windows Server, Active Directory, Linux, macOS |
-| **Network security** | Cisco IOS, Cisco ASA, IPsec VPN, ACLs, VLANs, Zero Trust |
-| **PKI & certificates** | AD CS, TLS, certificate lifecycle |
-| **SIEM & monitoring** | Microsoft Sentinel, Defender XDR, Splunk, Wireshark |
-| **Penetration testing** | Nmap, Metasploit, Burp Suite |
-| **Governance & risk** | ISO 27001, NIST, UK GDPR, Cyber Essentials |
+| **Identity & Microsoft 365** (labs) | Active Directory, MFA, licences, shared mailboxes, mailbox permissions |
+| **Cloud & infrastructure** (labs) | AWS (EC2, VPC), Windows Server, Linux, macOS |
+| **Network security** (labs) | Cisco IOS, Cisco ASA, IPsec VPN, ACLs, VLANs |
+| **PKI & certificates** (labs) | AD CS, TLS |
+| **Security tools** (internship and coursework) | Nmap, Nessus, Wireshark, Metasploit |
+| **Governance & risk** (coursework) | ISO 27001, NIST, UK GDPR, Cyber Essentials |
 | **Scripting** | Python, Bash, PowerShell |
+| **Basic familiarity** | Microsoft Sentinel, Defender XDR, Splunk, Burp Suite |
 
 ---
 
 ## Certifications & Courses
 
-- CompTIA Security+ (SY0-701) course, completed April 2026
+- CompTIA Security+ (SY0-701) course, completed April 2026 (exam not taken)
 - Introduction to Cybersecurity, Cisco Networking Academy (2023)
 - Cybersecurity Job Simulation, Mastercard / Forage (2023)
 - Linux for Network Engineers, Udemy (2021)
