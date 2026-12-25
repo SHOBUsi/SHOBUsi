@@ -16,15 +16,15 @@ Built a Windows Server 2022 domain controller on EC2, from an empty VPC to a ver
 
 `Active Directory` `Windows Server 2022` `AWS VPC` `DNS` `PowerShell`
 
-### [Two-Tier PKI Design & Implementation](https://github.com/SHOBUsi/two-tier-pki-windows-server)
+### [Two-Tier PKI on Windows Server](https://github.com/SHOBUsi/two-tier-pki-windows-server)
 
-Built a full certificate chain on AWS EC2: offline Root CA (RSA 4096 / SHA-256), Enterprise Issuing CA, and an IIS site served over HTTPS. Screenshots cover each stage, from Root CA setup to the trusted certificate in the browser.
+Built a full certificate chain on AWS EC2: offline Root CA (RSA 4096 / SHA-256), Enterprise Issuing CA, and an IIS site served over HTTPS. Includes a five-phase walkthrough with screenshots, from Root CA setup to the trusted certificate in the browser.
 
 `AD CS` `TLS` `IIS` `Active Directory` `AWS EC2`
 
-### [Enterprise Network Security Architecture](https://github.com/SHOBUsi/secure-network-design-cisco-pkt)
+### [Secure Multi-Site Network Design](https://github.com/SHOBUsi/secure-network-design-cisco-pkt)
 
-Redesigned the network of a simulated bank, with separate DMZ, HQ and branch zones behind a Cisco ASA firewall and an AES-256 IPsec VPN between sites. Includes four technical write-ups and the Packet Tracer file.
+Redesigned the network of a simulated bank, with separate DMZ, HQ and branch zones behind a Cisco ASA firewall and an AES-256 IPsec VPN between sites. Includes a four-phase write-up and the Packet Tracer file.
 
 `Cisco ASA` `IPsec VPN` `OSPF` `VLANs` `ACLs` `IOS IPS` `Zero Trust`
 
@@ -34,7 +34,7 @@ Wrote a complete policy for a fictional UK café chain, covering data retention,
 
 `UK GDPR` `DPA 2018` `PCI-DSS` `ISO 27001` `ISO 22301` `NIST SP 800-30`
 
-### Tor Traffic Analysis (MSc dissertation)
+### [Tor Traffic Analysis (MSc dissertation)](https://github.com/SHOBUsi/tor-traffic-analysis)
 
 Studied how far traffic analysis can weaken anonymity on the Tor network, including website fingerprinting and flow correlation, using controlled simulations in Shadow.
 
@@ -65,9 +65,9 @@ Studied how far traffic analysis can weaken anonymity on the Tor network, includ
 
 ---
 
-## Certifications
+## Certifications & Courses
 
-- **In progress:** CompTIA Security+ (SY0-701)
+- CompTIA Security+ (SY0-701) course, completed April 2026
 - Introduction to Cybersecurity, Cisco Networking Academy (2023)
 - Cybersecurity Job Simulation, Mastercard / Forage (2023)
 - Linux for Network Engineers, Udemy (2021)
